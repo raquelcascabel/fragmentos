@@ -401,11 +401,40 @@
     gap: 0.8rem;
   }
 
+  .hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.9rem;
+    margin-top: 1.4rem;
+  }
+
+  .hero-instagram-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    color: var(--accent-2);
+    pointer-events: auto;
+  }
+
+  .hero-instagram-link:hover,
+  .hero-instagram-link:focus-visible {
+    color: var(--text);
+  }
+
+  .hero-instagram-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
   .hero-about-link {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    margin-top: 1.4rem;
     font-family: 'Space Grotesk', sans-serif;
     font-size: 0.85rem;
     letter-spacing: 0.22em;
@@ -519,7 +548,16 @@
       <div class="eyebrow">Raquel Bello Patricio</div>
       <h1>AI Content Creator<br>Video Editor<br>Visual Storytelling</h1>
       <p>Un recorrido entre cristal y estrellas. Cada fragmento, un trabajo distinto.<br>Haz scroll para avanzar.</p>
-      <a class="hero-about-link" href="sobre-mi.html">Sobre mí <span>→</span></a>
+      <div class="hero-links">
+        <a class="hero-about-link" href="sobre-mi.html">Sobre mí <span>→</span></a>
+        <a class="hero-instagram-link" href="https://www.instagram.com/raquelbellocreative/" target="_blank" rel="noopener" aria-label="Instagram de Raquel Bello Creative (abre en otra pestaña)" title="Instagram">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+      </div>
     </div>
     <div class="scroll-hint" id="scrollHint">
       <span class="line"></span>
